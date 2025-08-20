@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {}
+
+:root {
+    /* Primary */
+    --clr-navy-950: hsl(233, 49%, 7%);
+    --clr-blue-950: hsl(244, 38%, 16%);
+    --clr-purple-500: hsl(277, 64%, 61%);
+
+    /* Neutral */
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-white-75: hsla(0, 0%, 100%, 0.75);
+    --clr-white-60: hsla(0, 0%, 100%, 0.6);
+
+    /* font  */
+    --ff-base: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    --ff-accent: "Lexend Deca", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+}
+
+body {
+    font-size: 15px;
+    font-family: var(--ff-base);
+    background-color: var(--clr-navy-950);
+}
+
+.container {
+    background-color: var(--clr-blue-950);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 6rem 1.5rem;
+    color: var(--clr-white);
+}
+
+.container .image {
+    position: relative;
+    width: 100%;
+    height: 223px;
+    border-radius: 1rem 1rem 0 0;
+    overflow: hidden;
+
+    background:
+        linear-gradient(var(--clr-purple-500), var(--clr-purple-500)),
+        url(./images/image-header-mobile.jpg) center/cover no-repeat;
+    opacity: 2.6;
+    background-blend-mode: multiply;
+
+}
+
+
+
+.info h1 {
+    font-size: 26px;
+    margin: 2rem 2rem 1rem;
+}
+
+.info h1 span {
+    color: var(--clr-purple-500);
+}
+
+.info p {
+    margin: 0rem 2rem 0rem;
+    color: var(--clr-white-60);
+    line-height: 1.4rem;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.followers .numbers {
+    list-style: none;
+}
+
+.followers .numbers li {
+    text-transform: uppercase;
+    margin: 2rem;
+    letter-spacing: 0.1rem;
+}
+
+.followers .numbers li span {
+    font-size: 20px;
+    font-weight: 900;
+    margin: 0.5rem;
+}
+
+.followers .numbers li p {
+    color: var(--clr-white-75);
+    font-family: var(--ff-base);
+    opacity: 0.5;
+    font-size: 13px;
+    margin-top: 0.5rem;
+}
+
+@media (min-width:375px) {
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        flex-direction: row-reverse;
+        justify-content: center;
+        align-items: center;
+        width: 75%;
+        height: 60%;
+        margin: 7rem 0rem;
+border-radius: 0.1rem;
+    }
+
+    .container .image {
+        width: 110%;
+        height: 100%;
+        background:
+            linear-gradient(var(--clr-purple-500), var(--clr-purple-500)),
+            url(./images/image-header-desktop.jpg) center/cover no-repeat;
+    }
+
+    .article {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        padding: 3rem 6rem 3rem 4rem;
+        height: 100%;
+        text-align: start;
+
+    }
+
+    .info h1 {
+        font-size: 35px;
+        padding-bottom: 1rem;
+        margin: 0 0 2rem;
+        padding: 1rem 0.5rem;
+        text-align: left;
+    }
+
+
+    .info p {
+        margin: 0;
+        margin-bottom: 3rem ;
+        line-height: 1.7rem;
+        font-size: 16px;
+    }
+
+    .followers .numbers {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .followers .numbers li {
+        text-transform: uppercase;
+        margin: 1rem;
+        letter-spacing: 0.01rem;
+    }
+
+    .followers .numbers li span {
+        font-size: 20px;
+        font-weight: 900;
+        margin: 0.5rem;
+    }
+
+    .followers .numbers li p {
+        opacity: 0.5;
+        font-size: 13px;
+        /* margin-top: 0.5rem; */
+    }
+
+
+}
